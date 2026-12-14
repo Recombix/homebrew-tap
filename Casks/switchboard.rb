@@ -1,6 +1,6 @@
 cask "switchboard" do
-  version "0.14.10"
-  sha256 "53fc1a1cb22f279999bc5705eb057da64910651f28704f7605d83a0a17ba530f"
+  version "0.14.11"
+  sha256 "78a272bbc2c7e14dd66ef92b3eca9d3776b984a52e236fe4c7dbca7a7e934845"
 
   url "https://github.com/Recombix/switchboard-releases/releases/download/v#{version}/Switchboard-#{version}-arm64.dmg"
   name "Switchboard"
